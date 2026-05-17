@@ -1,6 +1,6 @@
 # Oil-Pipeline-Batch-Scheduling-Optimization
 
-To be updated
+To be updated further
 
 The project currently has two versions of the black-box model and corresponding execution files: a normal version and a tight version.
 
